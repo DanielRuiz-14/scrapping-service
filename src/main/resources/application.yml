@@ -1,0 +1,3 @@
+api:
+  liga_afade:
+    base_url: https://sportcapp.com:9006/open/api
