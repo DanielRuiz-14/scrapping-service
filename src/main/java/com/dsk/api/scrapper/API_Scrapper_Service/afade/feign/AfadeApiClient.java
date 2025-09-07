@@ -1,6 +1,6 @@
-package com.dsk.api.scrapper.API_Scrapper_Service.feign;
+package com.dsk.api.scrapper.API_Scrapper_Service.afade.feign;
 
-import com.dsk.api.scrapper.API_Scrapper_Service.feign.dto.LigaAfadeCategoriaDTO;
+import com.dsk.api.scrapper.API_Scrapper_Service.afade.dto.AfadeCategoryDTO;
 import java.util.List;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -10,9 +10,9 @@ import org.springframework.web.bind.annotation.PathVariable;
     name = "basicApiClient",
     url = "${api.liga_afade.base_url}"
 )
-public interface BasicApiClient {
+public interface AfadeApiClient {
 
   @GetMapping("/categorias/fase/{faseId}")
-  List<LigaAfadeCategoriaDTO> getCategoriasByFase(@PathVariable("faseId") Integer faseId);
+  List<AfadeCategoryDTO> getCategoriesByFase(@PathVariable("faseId") Integer faseId);
 
 }

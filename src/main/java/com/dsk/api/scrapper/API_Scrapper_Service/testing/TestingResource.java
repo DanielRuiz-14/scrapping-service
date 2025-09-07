@@ -1,6 +1,6 @@
 package com.dsk.api.scrapper.API_Scrapper_Service.testing;
 
-import com.dsk.api.scrapper.API_Scrapper_Service.feign.BasicApiClient;
+import com.dsk.api.scrapper.API_Scrapper_Service.afade.feign.AfadeApiClient;
 import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -11,11 +11,11 @@ import org.springframework.web.bind.annotation.RestController;
 @RequiredArgsConstructor
 public class TestingResource {
 
-  private final BasicApiClient basicApiClient;
+  private final AfadeApiClient afadeApiClient;
 
 
   @GetMapping("1")
   public void test1() {
-    basicApiClient.getCategoriasByFase(8);
+    afadeApiClient.getCategoriesByFase(8);
   }
 }

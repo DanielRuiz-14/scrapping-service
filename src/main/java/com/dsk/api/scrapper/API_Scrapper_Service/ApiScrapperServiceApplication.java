@@ -5,7 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.cloud.openfeign.EnableFeignClients;
 
 @SpringBootApplication
-@EnableFeignClients("com.dsk.api.scrapper.API_Scrapper_Service.feign")
+@EnableFeignClients
 public class ApiScrapperServiceApplication {
 
   public static void main(String[] args) {
